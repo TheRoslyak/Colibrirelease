@@ -1,0 +1,57 @@
+{
+    "classes": [
+        {
+            "className": "DataTableModel",
+            "object": true,
+            "qualifiedClassName": "DataTableModel",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        }
+                    ],
+                    "name": "addClient",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "packet",
+                            "type": "DataPacket"
+                        }
+                    ],
+                    "name": "addPacket",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        }
+                    ],
+                    "name": "removeClient",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "clear",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractTableModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "datatablemodel.h",
+    "outputRevision": 68
+}

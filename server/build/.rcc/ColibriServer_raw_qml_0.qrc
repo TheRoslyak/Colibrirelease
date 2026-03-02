@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qt/qml/ColibriSocket/">
+    <file alias="Main.qml">C:/Users/Konstantin/Documents/ColibriSocket/server/Main.qml</file>
+    <file alias="qml/ClientsView.qml">C:/Users/Konstantin/Documents/ColibriSocket/server/qml/ClientsView.qml</file>
+    <file alias="qml/DataView.qml">C:/Users/Konstantin/Documents/ColibriSocket/server/qml/DataView.qml</file>
+  </qresource>
+</RCC>
+

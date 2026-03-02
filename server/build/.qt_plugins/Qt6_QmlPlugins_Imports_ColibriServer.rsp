@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/Konstantin/Documents/ColibriSocket/server
+-cmake-output
+-output-file
+C:/Users/Konstantin/Documents/ColibriSocket/server/build/.qt_plugins/Qt6_QmlPlugins_Imports_ColibriServer.cmake
+-importPath
+C:/Users/Konstantin/Documents/ColibriSocket/server/build/ColibriSocket
+-importPath
+C:/Users/Konstantin/Documents/ColibriSocket/server/build
+-importPath
+D:/Qt/6.5.3/mingw_64/./qml
+-qrcFiles
+C:/Users/Konstantin/Documents/ColibriSocket/server/build/.rcc/qmake_ColibriSocket.qrc
+C:/Users/Konstantin/Documents/ColibriSocket/server/build/.rcc/ColibriServer_raw_qml_0.qrc

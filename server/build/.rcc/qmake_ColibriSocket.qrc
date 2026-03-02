@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/ColibriSocket">
+    <file alias="qmldir">C:/Users/Konstantin/Documents/ColibriSocket/server/build/ColibriSocket/qmldir</file>
+  </qresource>
+</RCC>
+

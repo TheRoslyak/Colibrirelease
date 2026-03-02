@@ -1,0 +1,7 @@
+C:/Users/Konstantin/Documents/ColibriSocket/client/build/CMakeFiles/ColibriClient.dir
+C:/Users/Konstantin/Documents/ColibriSocket/client/build/CMakeFiles/edit_cache.dir
+C:/Users/Konstantin/Documents/ColibriSocket/client/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Konstantin/Documents/ColibriSocket/client/build/CMakeFiles/list_install_components.dir
+C:/Users/Konstantin/Documents/ColibriSocket/client/build/CMakeFiles/install.dir
+C:/Users/Konstantin/Documents/ColibriSocket/client/build/CMakeFiles/install/local.dir
+C:/Users/Konstantin/Documents/ColibriSocket/client/build/CMakeFiles/install/strip.dir

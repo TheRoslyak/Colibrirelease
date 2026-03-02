@@ -1,0 +1,57 @@
+{
+    "classes": [
+        {
+            "className": "ClientConnection",
+            "object": true,
+            "qualifiedClassName": "ClientConnection",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "object",
+                            "type": "QJsonObject"
+                        }
+                    ],
+                    "name": "jsonReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        }
+                    ],
+                    "name": "disconnected",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "name": "onReadyRead",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "name": "onDisconnected",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "clientconnection.h",
+    "outputRevision": 68
+}

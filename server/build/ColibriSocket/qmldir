@@ -1,0 +1,7 @@
+module ColibriSocket
+typeinfo ColibriServer.qmltypes
+prefer :/qt/qml/ColibriSocket/
+Main 1.0 Main.qml
+ClientsView 1.0 qml/ClientsView.qml
+DataView 1.0 qml/DataView.qml
+

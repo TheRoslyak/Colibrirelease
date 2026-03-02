@@ -1,0 +1,143 @@
+{
+    "classes": [
+        {
+            "className": "ServerCore",
+            "object": true,
+            "qualifiedClassName": "ServerCore",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "info",
+                            "type": "ClientInfo"
+                        }
+                    ],
+                    "name": "clientConnected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        }
+                    ],
+                    "name": "clientDisconnected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "packet",
+                            "type": "DataPacket"
+                        }
+                    ],
+                    "name": "dataReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "name": "monitoringChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "name": "logMessage",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "name": "startServer",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "name": "stopServer",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        }
+                    ],
+                    "name": "enableMonitoring",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        }
+                    ],
+                    "name": "disableMonitoring",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "name": "onNewConnection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "object",
+                            "type": "QJsonObject"
+                        }
+                    ],
+                    "name": "onJsonReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "clientId",
+                            "type": "int"
+                        }
+                    ],
+                    "name": "onClientDisconnected",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "servercore.h",
+    "outputRevision": 68
+}
